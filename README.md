@@ -1,163 +1,47 @@
-
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=Harish%20Selvakannan&fontSize=45&fontColor=0176D3&animation=fadeIn" alt="Harish Selvakannan"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=0176D3&center=true&vCenter=true&width=750&lines=Salesforce+Developer;AI+%26+Enterprise+Integrations;Intelligent+Workflow+Automation;Building+Beyond+Conventional+CRM" alt="Typing animation"/>
-
-<p>
-  <b>Salesforce Engineering · Artificial Intelligence · Enterprise Automation</b>
-</p>
-
-<a href="mailto:harishselvakannan@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's_Connect-0176D3?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<img align="right" width="310" src="./curly-developer.svg" alt="Curly-haired developer working on a laptop"/>
-
-<h3 align="center">About Me</h3>
-
-<p align="center">
-Salesforce Developer passionate about building intelligent enterprise applications, automating complex workflows, and integrating AI into business solutions.
-</p>
-
-<h3 align="center">Engineering Focus</h3>
-
-<p align="center">
-Salesforce Development & Administration<br/>
-Artificial Intelligence & Integrations<br/>
-Enterprise Workflow Automation<br/>
-Backend Development & REST APIs
-</p>
-
-<h3 align="center">Currently Exploring</h3>
-
-<p align="center">
-<code>Agentforce</code>
-<code>Agentic AI</code>
-<code>Enterprise AI</code>
-</p>
-
-<br clear="all"/>
-
-<br/>
-
-<div align="center">
-
+  <img src="https://capsule-render.vercel.app/api?type=transparent&amp;height=65&amp;text=Harish%20Selvakannan&amp;fontSize=40&amp;fontColor=0176D3" alt="Harish Selvakannan" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=800&amp;color=0176D3&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=35&amp;lines=Salesforce+Developer;AI+%26+Enterprise+Integrations;Intelligent+Workflow+Automation" alt="Salesforce Developer | AI Integrations | Workflow Automation" />
+</div><img align="right" width="290" src="./curly-developer.svg" alt="Animated curly-haired developer working on a laptop" /><h3 align="center">About Me</h3>
+<p align="center">Building Salesforce applications, intelligent workflows and scalable integrations that solve real-world business problems.</p>
+<p align="center"><b>Engineering Focus</b><br/>
+Salesforce Development &amp; Administration<br/>
+AI Integrations &amp; Workflow Automation<br/>
+Backend Engineering &amp; REST APIs</p>
+<p align="center"><b>Currently Exploring</b><br/>
+<code>Agentforce</code> · <code>Agentic AI</code> · <code>Enterprise AI</code></p>
+<br clear="all" /><div align="center">
 <h3>Technology Stack</h3>
-
-<sub>SALESFORCE ENGINEERING</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apex-032D60?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LWC-0176D3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOQL-032D60?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOSL-0176D3?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Sales_Cloud-0176D3?style=flat-square"/>
-<img src="https://img.shields.io/badge/Service_Cloud-0176D3?style=flat-square"/>
-<img src="https://img.shields.io/badge/Experience_Cloud-0176D3?style=flat-square"/>
-<img src="https://img.shields.io/badge/Salesforce_Flows-032D60?style=flat-square"/>
-
-<br/><br/>
-
-<sub>PROGRAMMING & BACKEND</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,java,django,mongodb&theme=dark" alt="Programming technologies"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST_APIs-032D60?style=for-the-badge"/>
-
-<br/><br/>
-
-<sub>ARTIFICIAL INTELLIGENCE & AUTOMATION</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_Integration-181717?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Intelligent_Automation-635BFF?style=for-the-badge"/>
-
-<br/><br/>
-
-<sub>DEVELOPMENT & DEPLOYMENT</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Gearset-0176D3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-
-<br/><br/>
-
-<sub>DATA ENGINEERING & ANALYTICS</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Microsoft_Fabric-107C10?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black"/>
-
-<br/><br/>
-
+<p><b>Salesforce Engineering</b><br/>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&amp;logo=salesforce&amp;logoColor=white" alt="Salesforce" />
+<img src="https://img.shields.io/badge/Apex-032D60?style=flat-square" alt="Apex" />
+<img src="https://img.shields.io/badge/LWC-0176D3?style=flat-square" alt="LWC" />
+<img src="https://img.shields.io/badge/SOQL-032D60?style=flat-square" alt="SOQL" />
+<img src="https://img.shields.io/badge/SOSL-0176D3?style=flat-square" alt="SOSL" />
+<img src="https://img.shields.io/badge/Flows-0176D3?style=flat-square" alt="Flows" /><br/>
+<sub>Sales Cloud · Service Cloud · Experience Cloud</sub></p>
+<p><b>Programming &amp; Backend</b><br/>
+<img src="https://skillicons.dev/icons?i=python,java,django,mongodb&amp;theme=light" alt="Python, Java, Django, MongoDB" height="40" /><br/>
+<code>SQL</code> · <code>REST APIs</code></p>
+<p><b>AI &amp; Automation</b><br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/AI_Integration-0176D3?style=flat-square" alt="AI Integration" />
+<img src="https://img.shields.io/badge/Workflow_Automation-635BFF?style=flat-square" alt="Workflow Automation" /></p>
+<p><b>Development &amp; Deployment</b><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=light" alt="Git, GitHub, VS Code" height="40" /><br/>
+<img src="https://img.shields.io/badge/Gearset-0176D3?style=flat-square" alt="Gearset" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&amp;logo=jira&amp;logoColor=white" alt="Jira" /></p>
+<p><b>Data Engineering &amp; Analytics</b><br/>
+<img src="https://img.shields.io/badge/Microsoft_Fabric-107C10?style=flat-square" alt="Microsoft Fabric" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI" /></p>
 <h3>Professional Credentials</h3>
-
-<img src="https://img.shields.io/badge/Microsoft_Certified-DP--700-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Microsoft_Certified-PL--300-0078D4?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Claude_Architect-Foundational-D97757?style=for-the-badge"/>
-
-<br/><br/>
-
-<h3>Beyond Conventional CRM</h3>
-
 <p>
-Exploring how AI agents, intelligent automation and enterprise integrations<br/>
-can transform the way businesses operate.
+<img src="https://img.shields.io/badge/Microsoft_Certified-DP--700-0078D4?style=flat-square" alt="Microsoft DP-700" />
+<img src="https://img.shields.io/badge/Microsoft_Certified-PL--300-0078D4?style=flat-square" alt="Microsoft PL-300" />
+<img src="https://img.shields.io/badge/Claude_Architect-Foundational-D97757?style=flat-square" alt="Claude Architect Foundational" />
 </p>
-
-<br/>
-
-<code>DESIGN</code>
-&nbsp; · &nbsp;
-<code>DEVELOP</code>
-&nbsp; · &nbsp;
-<code>INTEGRATE</code>
-&nbsp; · &nbsp;
-<code>AUTOMATE</code>
-
-<br/><br/>
-
 <h3>Let's Connect</h3>
-
-<p>
-Open to meaningful collaborations in Salesforce, AI and enterprise engineering.
-</p>
-
-<a href="mailto:harishselvakannan@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-181717?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<sub>Engineering intelligent solutions. Building beyond boundaries.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:032D60,50:0176D3,100:00A1E0&height=90&section=footer"/>
-
+<p>Open to collaborations in Salesforce, AI integrations and enterprise automation.</p>
+<a href="mailto:harishselvakannan@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0176D3?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Harish" /></a>
+<p><sub>Develop · Integrate · Automate · Optimize</sub></p>
 </div>
