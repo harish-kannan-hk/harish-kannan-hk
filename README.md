@@ -31,9 +31,7 @@ Enterprise Application Engineering &amp; REST APIs<br/>
 Intelligent Automation &amp; AI Integrations
 </p>
 
-<h3 align="center">
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Currently Exploring
-</h3>
+<h3>Currently Exploring</h3>
 
 <p align="center">
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
